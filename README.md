@@ -75,7 +75,7 @@
 ## 系统要求
 
 - Windows 10 / 11 x64
-- 安装包与免安装 zip 都在 [Releases](https://github.com/zjh1934/ming-du/releases/latest)：
+- 安装包与免安装 zip 都在 [Releases](https://github.com/zjh1934/mingread/releases/latest)：
   `MingRead-3.2.2-setup.exe`（安装）或 `MingRead-3.2.2-win-x64.zip`（免安装）
 
 ## 自己编译
